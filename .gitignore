@@ -1,0 +1,16 @@
+# OpenClaw local state
+.openclaw/
+
+# Local/private content not intended for repo by default
+Obsidian/
+downloads
+playwright-test/node_modules/
+
+# OS/editor noise
+.DS_Store
+*.swp
+*.tmp
+
+# Optional local secrets/env
+.env
+.env.*

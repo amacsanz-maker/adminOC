@@ -7,7 +7,9 @@ Mantener el contexto activo chico y el estado durable fuera del chat.
 - `MEMORY.md`: memoria duradera y restricciones globales.
 - `memory/`: memoria semántica por tema (`preferences.md`, `projects.md`, `ideas.md`, `todos.md`).
 - `notes/`: notas operativas y de trabajo por caso o tema.
+- `notes/research/`: notas por investigación, comparativas de fuentes e hipótesis.
 - `state/`: estado corto y actualizado de tareas activas.
+- `reports/research/`: briefs y entregables de investigación.
 - `archive/`: material cerrado o viejo que no hace falta releer seguido.
 - `scratch/`: borradores temporales y experimentos.
 - `skills/`: skills locales futuras si hicieran falta.

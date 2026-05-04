@@ -1,9 +1,9 @@
-# MEMORY.md - Workspace personal
+# MEMORY.md - Workspace research
 
-Memoria de largo plazo del bot personal.
+Memoria de largo plazo del agente personal de investigación.
 
 ## Reglas
-- Guardar aquí contexto importante, preferencias duraderas, proyectos personales y restricciones operativas.
+- Guardar aquí contexto importante, preferencias duraderas, líneas de investigación y restricciones operativas.
 - No mezclar con el workspace de mercados salvo petición explícita.
 
 ## Restricciones activas
@@ -12,13 +12,14 @@ Memoria de largo plazo del bot personal.
 
 ## Organización de memoria
 - Memoria adicional organizada en `memory/preferences.md`, `memory/projects.md`, `memory/ideas.md` y `memory/todos.md`.
-- Notas operativas y de trabajo en `notes/`.
-- Estado corto de tareas activas en `state/`.
+- Notas de investigación en `notes/research/`.
+- Estado corto de tareas activas en `state/active/`.
+- Informes y salidas útiles en `reports/research/`.
 - Archivo histórico o material cerrado en `archive/`.
 - Vault visible de Obsidian ubicada en `/Users/TonyOpenClaw/Documents/obsidian`.
 
 ## Higiene de contexto
 - No usar el chat como almacenamiento principal.
-- Resumir tareas largas en archivos cortos dentro de `state/` o `notes/`.
+- Resumir investigaciones largas en archivos cortos dentro de `state/` o `notes/research/`.
 - Guardar en `MEMORY.md` y `memory/` solo lo durable o reutilizable.
-- Mover material cerrado a `archive/` cuando deje de ser activo.
+- Archivar pruebas, residuos y material cerrado cuando deje de ser activo.

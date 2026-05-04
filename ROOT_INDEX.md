@@ -17,8 +17,10 @@ Only core files should stay in root when possible:
 - `docs/` -> guides, templates, reference
 - `memory/` -> durable personal memory
 - `notes/` -> operational notes
+- `notes/research/` -> investigation notes by topic
 - `state/` -> active compact status
 - `reports/` -> current outputs worth keeping at hand
+- `reports/research/` -> research briefs and synthesized outputs
 - `archive/` -> historical material
 - `skills/` -> local skills
 - `scratch/` -> temporary work
@@ -26,7 +28,7 @@ Only core files should stay in root when possible:
 ## Helpful entry points
 - `docs/INDEX.md`
 - `state/active/`
-- `notes/cases/`
+- `notes/research/`
 - `memory/`
 
 ## Rule

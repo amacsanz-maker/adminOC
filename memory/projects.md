@@ -13,3 +13,7 @@
 
 ## Proyecto / sistema personal
 - Interés en usar OpenClaw, Telegram, correo y Obsidian como sistema personal conectado.
+
+## Línea de investigación: inversión temática
+- Se guardó una tesis reusable sobre `silver economy / longevity / aging population` para futuras decisiones de inversión.
+- Enfoque recomendado: evaluar subsectores concretos (salud, medtech, seguros/retiro, tecnología asistiva, senior housing) y no tratar +50 como bloque homogéneo.

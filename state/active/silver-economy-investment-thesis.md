@@ -1,24 +1,15 @@
 # Silver economy investment thesis
 
-## objective
-Evaluar si la economía del envejecimiento / longevidad puede funcionar como tesis de inversión y qué vehículos/subsectores merecen seguimiento.
+## what changed
+- Guardé la tesis en una nota de conocimiento reutilizable en `notes/research/silver-economy-investment-thesis.md`.
+- Dejé esta línea activa como puntero corto para futuras ampliaciones.
 
-## current status
-Hipótesis preliminar: sí es una megatendencia invertible, pero conviene tratarla como canasta de subsectores y no como bloque demográfico uniforme.
+## what is now true
+- La tesis base quedó definida: `aging population / longevity / silver economy` es una megatendencia viable, pero debe evaluarse por subsectores.
+- Los filtros principales son: necesidad real, recurrencia, demografía favorable y cuidado con regulación/valuación.
+- Quedó establecido que 50-64, 65-79 y 80+ deben analizarse por separado.
 
-## decisions
-- Enfocar el tema como `aging population / longevity / silver economy`.
-- Priorizar negocios con demanda estructural, recurrencia y menor elasticidad al ciclo.
-- Separar claramente 50-64, 65-79 y 80+ para evitar una tesis demasiado genérica.
-
-## next steps
-1. Mapear subsectores con mejor economics (medtech, managed care, telehealth/monitoring, retirement/wealth, senior housing).
-2. Armar watchlist de ETFs y acciones para cada subtema.
-3. Comparar valuación, regulación y cyclicality antes de tomar exposición.
-
-## references
-- IMF WEO Apr 2025, Chapter 2: The Rise of the Silver Economy.
-- UN Ageing / World Population Prospects 2024.
-- AARP Global Longevity Economy.
-- Global X AGNG.
-- justETF ageing population ETF guide.
+## what remains next
+1. Mapear sectores/subsectores con mejor economics.
+2. Armar watchlist de ETFs y acciones.
+3. Comparar valuación, regulación y cyclicality antes de usarla en decisiones de inversión.

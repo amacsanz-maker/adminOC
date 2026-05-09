@@ -4,12 +4,14 @@
 - Video: `Vibe Coding con OpenCode Go: alternativa a Claude o Cursor?`
 - Canal: Juanpol DI
 - URL: https://www.youtube.com/watch?v=-RlY1itovHs
-- Acceso real: solo metadata + descripción corta pública; no se obtuvo transcripción completa del video.
+- Intento en `youtube-transcript.io`: el endpoint `/api/transcripts/v2` devolvió `Transcript not available`, con `tracks: []` y sin transcript descargable para este video al momento de la consulta.
+- Material accesible real: metadata pública + descripción expandida devuelta por `youtube-transcript.io` en la respuesta de error.
 
 ## high-confidence takeaways
 1. El ángulo del video es práctico: probar si OpenCode Go puede servir como alternativa real a Claude Code, Cursor o Codex.
 2. Para ese tipo de uso, la configuración importa más que la herramienta sola: proveedor, modelo por defecto, modo Plan/Build y contexto del proyecto.
 3. OpenCode Go está pensado como opción de bajo costo y acceso estable a modelos abiertos para coding.
+4. La descripción expandida del video refuerza cuatro focos concretos: instalación local, prueba comparativa de modelos (Qwen, Minimax, Kimi K2), integración con git/archivos locales y evaluación honesta de límites vs Cursor/Claude Code.
 
 ## setup ideas worth applying
 ### 1) Usar OpenCode Go como proveedor base de trabajo

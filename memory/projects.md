@@ -13,6 +13,7 @@
 
 ## Proyecto / sistema personal
 - Interés en usar OpenClaw, Telegram, correo y Obsidian como sistema personal conectado.
+- Interés práctico en configurar OpenCode/OpenCode Go como herramienta de trabajo, con foco en modelos, comandos y flujo Plan/Build.
 
 ## Línea de investigación: inversión temática
 - Se guardó una tesis reusable sobre `silver economy / longevity / aging population` para futuras decisiones de inversión.
